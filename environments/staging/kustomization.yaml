@@ -86,7 +86,7 @@ helmCharts:
     valuesInline:
       replicaCount: 1
       image:
-        tag: b06a929708e925a54dbd097630e255d67f4a1302
+        tag: beb1c0c542895edca9786f0b4d46f0e9b977f3c6
       env:
         NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
         REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
@@ -159,7 +159,7 @@ helmCharts:
     valuesInline:
       replicaCount: 1
       image:
-        tag: b06a929708e925a54dbd097630e255d67f4a1302
+        tag: beb1c0c542895edca9786f0b4d46f0e9b977f3c6
       env:
         NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
         REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
