@@ -156,7 +156,7 @@ helmCharts:
     valuesInline:
       replicaCount: 1
       image:
-        tag: b06a929708e925a54dbd097630e255d67f4a1302
+        tag: 3ca72c197c0b698a6dd05483c1c6049604cd0071
       resources:
         requests:
           cpu: 100m
