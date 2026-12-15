@@ -135,6 +135,24 @@ helmCharts:
         limits:
           cpu: 500m
           memory: 512Mi
+  - name: ops
+    releaseName: ops
+    namespace: kora-staging
+    valuesInline:
+      replicaCount: 1
+      image:
+        # First staging deploy (2026-12-15): the image dev has run since 2026-11-16.
+        tag: 547fea7e5b21f82636d4c72e2585ad99572125e8
+      env:
+        NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
+        REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
+        VAULT_K8S_ROLE: "ops-staging"
+      resources:
+        requests:
+          cpu: 100m
+          memory: 128Mi
+        limits:
+          cpu: 300m
   - name: quality
     releaseName: quality
     namespace: kora-staging
