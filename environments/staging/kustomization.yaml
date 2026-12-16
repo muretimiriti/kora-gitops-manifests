@@ -33,6 +33,7 @@ helmCharts:
       replicaCount: 1
       image:
         tag: 8c1996b672e13bdeceff4af3acd6a864305561d3
+        digest: sha256:d7f2c4fceec159d43772220ffb4d23fe80cd8ff798c9ea2991146d6cf341e68c
       env:
         NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
         REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
@@ -51,6 +52,7 @@ helmCharts:
       replicaCount: 1
       image:
         tag: 8c1996b672e13bdeceff4af3acd6a864305561d3
+        digest: sha256:2a211b4929c356b3a196f3bfd797a24879504df1dd9a9005c581f03dd3a93419
       env:
         NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
         REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
@@ -69,6 +71,7 @@ helmCharts:
       replicaCount: 1
       image:
         tag: cea3562d81e44d0f8784a7c4b2be748fe93b4ca1
+        digest: sha256:a84f01b38350bdb34c758d3f543d8eda0561159b8cee77d31707f03f4a5e3cfb
       env:
         NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
         REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
@@ -87,6 +90,7 @@ helmCharts:
       replicaCount: 1
       image:
         tag: 3ca72c197c0b698a6dd05483c1c6049604cd0071
+        digest: sha256:d01411529ce1d3c5fc2b1a97d3e34323690366a9a07d77ced4f6af640f3dcb32
       env:
         NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
         REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
@@ -106,6 +110,7 @@ helmCharts:
       replicaCount: 1
       image:
         tag: b06a929708e925a54dbd097630e255d67f4a1302
+        digest: sha256:3c0630fb165e27e6f323c45f3cb40dbf3a1f1a648a1f0fc7f775b5bfef8471e3
       env:
         NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
         REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
@@ -124,6 +129,7 @@ helmCharts:
       replicaCount: 1
       image:
         tag: 8c1996b672e13bdeceff4af3acd6a864305561d3
+        digest: sha256:134e05d1506e02e93d424dd45ed43111c7b7eb20535931b6effa7a17e5a46ae0
       env:
         NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
         REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
@@ -143,6 +149,7 @@ helmCharts:
       image:
         # First staging deploy (2026-12-15): the image dev has run since 2026-11-16.
         tag: 547fea7e5b21f82636d4c72e2585ad99572125e8
+        digest: sha256:6c813d9fc28a3b28b6e55ba164dc2039ac13291a6453c6505c25b056ce1ba4c8
       env:
         NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
         REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
@@ -160,6 +167,7 @@ helmCharts:
       replicaCount: 1
       image:
         tag: b06a929708e925a54dbd097630e255d67f4a1302
+        digest: sha256:6c6e99727b86ce2d03d4ca8e1e4dff4ef58c40909b49cea6ceae2d1f111330d3
       env:
         NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
         REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
@@ -178,6 +186,7 @@ helmCharts:
       replicaCount: 1
       image:
         tag: beb1c0c542895edca9786f0b4d46f0e9b977f3c6
+        digest: sha256:2d26da115ca6b9e100803989efef5fe0ae7d006ca3973fafe9d8a4a6b6a099e0
       env:
         NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
         REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
@@ -196,6 +205,7 @@ helmCharts:
       replicaCount: 1
       image:
         tag: 8c1996b672e13bdeceff4af3acd6a864305561d3
+        digest: sha256:ced7132001ae853d43e8b7d3e7263416e43fb4607df4a4c0b2e87daa93de8b73
       env:
         NATS_URL: "nats://nats.kora-staging.svc.cluster.local:4222"
         REDIS_URL: "redis://redis-master.kora-staging.svc.cluster.local:6379"
