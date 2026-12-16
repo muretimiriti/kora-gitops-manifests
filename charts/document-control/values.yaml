@@ -1,6 +1,9 @@
 image:
   repository: ghcr.io/muretimiriti/kora-document-control
   tag: latest # overridden per environment -- environments/*/kustomization.yaml's valuesInline
+  # sha256 digest of that tag, written by CI with it (open-promotion-pr). Rendered as tag@digest -- the exact
+  # form Kyverno's verify-kora-image-signatures (mutateDigest) produces, so live matches git and ArgoCD stays Synced.
+  digest: ""
   pullPolicy: Always # dev-latest is a floating tag; IfNotPresent silently served stale cached images (found: a rebuilt-and-repushed realtime-gateway image was ignored on restart)
 replicaCount: 1
 
